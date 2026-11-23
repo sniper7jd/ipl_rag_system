@@ -1,6 +1,6 @@
 {
-  "snapshot": "bb3356bec8582f6e",
-  "built_at": "2026-11-16T16:00:40Z",
+  "snapshot": "4184c1da8cc72ba3",
+  "built_at": "2026-11-23T18:23:54Z",
   "num_questions": 30,
   "dropped_for_drift": [],
   "k": 5,
@@ -8,41 +8,42 @@
     {
       "method": "Dense only (bge-small + FAISS)",
       "hit@1": 0.4,
-      "hit@5": 0.7,
-      "mrr@10": 0.543,
-      "avg_ms": 6
+      "hit@5": 0.667,
+      "mrr@10": 0.527,
+      "avg_ms": 4
     },
     {
       "method": "BM25 only",
       "hit@1": 0.3,
       "hit@5": 0.6,
-      "mrr@10": 0.43,
-      "avg_ms": 1
+      "mrr@10": 0.427,
+      "avg_ms": 0
     },
     {
       "method": "Hybrid (RRF)",
       "hit@1": 0.433,
       "hit@5": 0.7,
-      "mrr@10": 0.547,
-      "avg_ms": 9
+      "mrr@10": 0.543,
+      "avg_ms": 5
     },
     {
       "method": "Hybrid + rerank",
       "hit@1": 0.567,
-      "hit@5": 0.833,
-      "mrr@10": 0.682,
-      "avg_ms": 1974
+      "hit@5": 0.8,
+      "mrr@10": 0.67,
+      "avg_ms": 1662
     },
     {
       "method": "Hybrid + rerank + query understanding",
       "hit@1": 0.633,
-      "hit@5": 0.967,
-      "mrr@10": 0.776,
-      "avg_ms": 2098
+      "hit@5": 0.933,
+      "mrr@10": 0.765,
+      "avg_ms": 1671
     }
   ],
   "full_pipeline_misses": [
-    "dates_2026"
+    "dates_2026",
+    "csk_current_coach"
   ],
   "ranks": {
     "Dense only (bge-small + FAISS)": {
@@ -72,9 +73,9 @@
       "csk_titles": 1,
       "first_champion": 1,
       "gt_title_year": 3,
-      "mi_owner": 8,
+      "mi_owner": null,
       "gt_home_ground": 7,
-      "csk_current_coach": 3,
+      "csk_current_coach": null,
       "lsg_current_captain": 6
     },
     "BM25 only": {
@@ -98,7 +99,7 @@
       "gt_top_scorer_this_season": null,
       "rcb_q1_score_2026": 3,
       "final_potm_2026": 2,
-      "samson_trade": 4,
+      "samson_trade": 3,
       "auction_venue_2026": 1,
       "dhoni_salary_2026": null,
       "csk_titles": 1,
@@ -106,14 +107,14 @@
       "gt_title_year": null,
       "mi_owner": null,
       "gt_home_ground": 2,
-      "csk_current_coach": 2,
-      "lsg_current_captain": 6
+      "csk_current_coach": 3,
+      "lsg_current_captain": 7
     },
     "Hybrid (RRF)": {
       "champion_2026": 5,
       "runner_up_2026": 2,
       "top_scorer_2026": 4,
-      "top_wickets_2026": 6,
+      "top_wickets_2026": 7,
       "mvp_2026": 1,
       "matches_2026": 1,
       "dates_2026": 2,
@@ -137,8 +138,8 @@
       "first_champion": 1,
       "gt_title_year": 10,
       "mi_owner": null,
-      "gt_home_ground": 3,
-      "csk_current_coach": 8,
+      "gt_home_ground": 4,
+      "csk_current_coach": 9,
       "lsg_current_captain": 4
     },
     "Hybrid + rerank": {
@@ -168,9 +169,9 @@
       "csk_titles": 1,
       "first_champion": 1,
       "gt_title_year": 1,
-      "mi_owner": 5,
+      "mi_owner": 4,
       "gt_home_ground": 3,
-      "csk_current_coach": 2,
+      "csk_current_coach": 9,
       "lsg_current_captain": 2
     },
     "Hybrid + rerank + query understanding": {
@@ -200,9 +201,9 @@
       "csk_titles": 1,
       "first_champion": 1,
       "gt_title_year": 1,
-      "mi_owner": 5,
+      "mi_owner": 4,
       "gt_home_ground": 3,
-      "csk_current_coach": 2,
+      "csk_current_coach": 9,
       "lsg_current_captain": 2
     }
   }
