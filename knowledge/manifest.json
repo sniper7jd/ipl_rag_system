@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-11-30T19:27:47Z",
-  "content_hash": "a0c77fb96324fee7",
+  "built_at": "2026-12-07T19:50:37Z",
+  "content_hash": "528c7dfc6b838f5e",
   "latest_season": 2026,
   "embedding_model": "BAAI/bge-small-en-v1.5",
   "chunking": "structured",
@@ -10,12 +10,12 @@
     {
       "title": "2026 Chennai Super Kings season",
       "url": "https://en.wikipedia.org/wiki/2026_Chennai_Super_Kings_season",
-      "revision_timestamp": "2026-10-12T22:22:17Z"
+      "revision_timestamp": "2026-12-01T01:38:07Z"
     },
     {
       "title": "2026 Delhi Capitals season",
       "url": "https://en.wikipedia.org/wiki/2026_Delhi_Capitals_season",
-      "revision_timestamp": "2026-11-25T00:25:51Z"
+      "revision_timestamp": "2026-12-01T01:38:13Z"
     },
     {
       "title": "2026 Gujarat Titans season",
@@ -25,7 +25,7 @@
     {
       "title": "2026 Indian Premier League",
       "url": "https://en.wikipedia.org/wiki/2026_Indian_Premier_League",
-      "revision_timestamp": "2026-11-25T00:26:22Z"
+      "revision_timestamp": "2026-12-01T01:38:16Z"
     },
     {
       "title": "2026 Kolkata Knight Riders season",
@@ -35,17 +35,17 @@
     {
       "title": "2026 Lucknow Super Giants season",
       "url": "https://en.wikipedia.org/wiki/2026_Lucknow_Super_Giants_season",
-      "revision_timestamp": "2026-11-22T19:04:41Z"
+      "revision_timestamp": "2026-12-06T19:57:45Z"
     },
     {
       "title": "2026 Mumbai Indians season",
       "url": "https://en.wikipedia.org/wiki/2026_Mumbai_Indians_season",
-      "revision_timestamp": "2026-11-22T19:08:00Z"
+      "revision_timestamp": "2026-12-04T22:36:37Z"
     },
     {
       "title": "2026 Punjab Kings season",
       "url": "https://en.wikipedia.org/wiki/2026_Punjab_Kings_season",
-      "revision_timestamp": "2026-10-12T22:23:56Z"
+      "revision_timestamp": "2026-12-03T00:43:57Z"
     },
     {
       "title": "2026 Rajasthan Royals season",
@@ -55,7 +55,7 @@
     {
       "title": "2026 Royal Challengers Bengaluru season",
       "url": "https://en.wikipedia.org/wiki/2026_Royal_Challengers_Bengaluru_season",
-      "revision_timestamp": "2026-10-12T22:24:21Z"
+      "revision_timestamp": "2026-12-06T19:58:08Z"
     },
     {
       "title": "2026 Sunrisers Hyderabad season",
@@ -65,27 +65,27 @@
     {
       "title": "Chennai Super Kings",
       "url": "https://en.wikipedia.org/wiki/Chennai_Super_Kings",
-      "revision_timestamp": "2026-11-26T18:06:32Z"
+      "revision_timestamp": "2026-12-04T22:57:50Z"
     },
     {
       "title": "Delhi Capitals",
       "url": "https://en.wikipedia.org/wiki/Delhi_Capitals",
-      "revision_timestamp": "2026-11-26T07:30:32Z"
+      "revision_timestamp": "2026-12-06T20:27:56Z"
     },
     {
       "title": "Gujarat Titans",
       "url": "https://en.wikipedia.org/wiki/Gujarat_Titans",
-      "revision_timestamp": "2026-11-20T11:18:37Z"
+      "revision_timestamp": "2026-12-01T02:24:16Z"
     },
     {
       "title": "Indian Premier League",
       "url": "https://en.wikipedia.org/wiki/Indian_Premier_League",
-      "revision_timestamp": "2026-11-28T17:49:15Z"
+      "revision_timestamp": "2026-12-04T14:23:35Z"
     },
     {
       "title": "Kolkata Knight Riders",
       "url": "https://en.wikipedia.org/wiki/Kolkata_Knight_Riders",
-      "revision_timestamp": "2026-11-27T16:41:50Z"
+      "revision_timestamp": "2026-12-02T13:25:52Z"
     },
     {
       "title": "List of Indian Premier League seasons and results",
@@ -100,7 +100,7 @@
     {
       "title": "Mumbai Indians",
       "url": "https://en.wikipedia.org/wiki/Mumbai_Indians",
-      "revision_timestamp": "2026-11-29T17:38:57Z"
+      "revision_timestamp": "2026-12-06T22:19:17Z"
     },
     {
       "title": "Punjab Kings",
@@ -110,17 +110,17 @@
     {
       "title": "Rajasthan Royals",
       "url": "https://en.wikipedia.org/wiki/Rajasthan_Royals",
-      "revision_timestamp": "2026-11-25T13:52:05Z"
+      "revision_timestamp": "2026-12-01T03:19:18Z"
     },
     {
       "title": "Royal Challengers Bengaluru",
       "url": "https://en.wikipedia.org/wiki/Royal_Challengers_Bengaluru",
-      "revision_timestamp": "2026-11-24T00:24:44Z"
+      "revision_timestamp": "2026-12-03T02:31:14Z"
     },
     {
       "title": "Sunrisers Hyderabad",
       "url": "https://en.wikipedia.org/wiki/Sunrisers_Hyderabad",
-      "revision_timestamp": "2026-11-26T17:07:16Z"
+      "revision_timestamp": "2026-12-03T02:45:32Z"
     }
   ]
 }
